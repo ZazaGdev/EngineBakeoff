@@ -7,15 +7,20 @@ interval timed with the real clock.
 
 | | Godot 4.7.2 (Mobile renderer, Metal) | Unity 6.3 LTS 6000.3.26f1 (URP) |
 |---|---|---|
-| **iPhone frame time, average** | pending | pending |
-| **iPhone frame time, 99th percentile** | pending | pending |
-| **iPhone frame time, worst** | pending | pending |
-| **iPhone frames over 33 ms** | pending | pending |
+| **iPhone frame time, average** | 16.67 ms (60.0 fps) | 16.67 ms (60.0 fps) |
+| **iPhone frame time, 99th percentile** | 18.00 ms | 24.65 ms |
+| **iPhone frame time, worst** | 18.55 ms | 25.05 ms |
+| **iPhone frames over 33 ms** | 0 | 0 |
 | Download size on iPhone (App Store) | 25.3 MB | 24.7 MB |
 | Installed size on iPhone | 67.9 MB | 82.4 MB |
 | Uploaded IPA | 27 MB | 93 MB |
 | Cloud build time | about 3 min on GitHub's free macOS runner | 11.2 min on Unity Build Automation (of 100 free Mac min a month) + 1.5 min upload on GitHub |
 | Desktop check (RTX 5070 Ti, 10 s, not the phone) | avg 16.67, p99 16.97, worst 17.26 ms | avg 17.24, p99 30.72, worst 52.86 ms |
+
+iPhone frame times are from one Benchmark run per engine on an Apple A12 iPhone, 3601 frames
+each, run back to back. Screenshots of the results:
+[Godot](docs/results/godot-benchmark.png), [Unity](docs/results/unity-benchmark.png). The
+owner also played both by hand on 2026-10-17; both held 60 fps.
 
 Sizes are Apple's own numbers for an iPhone 16 Pro class device (`iPhone17,1`) from App
 Store Connect.
